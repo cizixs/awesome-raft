@@ -21,6 +21,7 @@ Due to its simplicity, raft is widely implemented in different lanaguages and so
 - [brpc/braft](https://github.com/brpc/braft): C++ implementation open sourced by Baidu Inc.
 - [alipay/sofa-jraft](https://github.com/alipay/sofa-jraft): Java implementation by Alipay Inc.
 - [wenweihu86/raft-java](https://github.com/wenweihu86/raft-java): Raft Java implementation that are simple and easy to understand.
+- [amlakbekaluachule/raftlab](https://github.com/amlakbekaluachule/raftlab): python implementation for education and testing: Raft with joint consensus, snapshotting, PreVote and linearizable reads, plus a deterministic fault-injection simulator with a mechanical invariant checker.
 
 ## Raft Friends
 
